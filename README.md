@@ -6,7 +6,7 @@ Tutaj znajdziesz materiały związane z Linuxem i Debianem - skrypty, konfigurac
 
 ## Kanał
 
-YouTube: [DebianNaStart]([TWÓJ_LINK_DO_KANAŁU](https://www.youtube.com/@DebianNaStart))
+YouTube: [YouTube – DebianNaStart](https://www.youtube.com/@DebianNaStart)
 
 ## Tematy
 
@@ -14,7 +14,6 @@ YouTube: [DebianNaStart]([TWÓJ_LINK_DO_KANAŁU](https://www.youtube.com/@Debian
 - Konfiguracja systemu
 - Narzędzia dla Linuksa
 - Terminal
-  
 
 ## Projekty
 
