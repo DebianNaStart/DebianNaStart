@@ -1,16 +1,25 @@
-## Hi there 👋
+# 🐧 DebianNaStart
 
-<!--
-**DebianNaStart/DebianNaStart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Witaj na GitHubie kanału **DebianNaStart**!
 
-Here are some ideas to get you started:
+Tutaj znajdziesz materiały związane z Linuxem i Debianem - skrypty, konfiguracje, projekty oraz pliki wykorzystywane w filmach.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Kanał
+
+YouTube: [DebianNaStart]([TWÓJ_LINK_DO_KANAŁU](https://www.youtube.com/@DebianNaStart))
+
+## Tematy
+
+- Debian / Devuan / Linux
+- Konfiguracja systemu
+- Narzędzia dla Linuksa
+- Terminal
+  
+
+## Projekty
+
+Repozytoria będą zawierać materiały i projekty powiązane z filmami na kanale.
+
+---
+
+**DebianNaStart** — zacznij przygodę z Debianem
